@@ -5,7 +5,7 @@ const asciiArt =
   "███╗░░██╗██╗░█████╗░██╗░░██╗░█████╗░██╗░░░░░░█████╗░░██████╗  ██╗░░░░░░█████╗░███╗░░░███╗\n████╗░██║██║██╔══██╗██║░░██║██╔══██╗██║░░░░░██╔══██╗██╔════╝  ██║░░░░░██╔══██╗████╗░████║\n██╔██╗██║██║██║░░╚═╝███████║██║░░██║██║░░░░░███████║╚█████╗░  ██║░░░░░███████║██╔████╔██║\n██║╚████║██║██║░░██╗██╔══██║██║░░██║██║░░░░░██╔══██║░╚═══██╗  ██║░░░░░██╔══██║██║╚██╔╝██║\n██║░╚███║██║╚█████╔╝██║░░██║╚█████╔╝███████╗██║░░██║██████╔╝  ███████╗██║░░██║██║░╚═╝░██║\n╚═╝░░╚══╝╚═╝░╚════╝░╚═╝░░╚═╝░╚════╝░╚══════╝╚═╝░░╚═╝╚═════╝░  ╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝";
 
 const intro =
-  "Hi, I'm Nick Lam! Welcome to NickShell, my portfolio website. I graduated from Western University with an Honors in Computer Science (HBSc) and an Honors in Business Administration (HBA) from the Ivey Business School. I'm currently a Software Engineer II, Full-Stack at Gather AI, where I build data platforms and analytics tools for autonomous drone warehouse operations. I'm always hacking away at some new side project or learning something new. If you want to see my resume, type 'resume'.\n\nType 'help' or 'h' to see what other commands are available. Have fun exploring this site!";
+  "Hi, I'm Nick Lam! Welcome to NickShell, my portfolio website. I graduated from Western University with an Honors in Computer Science (HBSc) and an Honors in Business Administration (HBA) from the Ivey Business School (September 2020 - April 2025), where I placed 1st in 3 case competitions, won 2 hackathons, and served as VP Projects at Founders Network and Project Director at WesternAI. I'm a Field Engineer and Pod Lead at Decagon, where I build and deploy enterprise AI agents. I'm always hacking away at some new side project or learning something new. If you want to see my resume, type 'resume'.\n\nType 'help' or 'h' to see what other commands are available. Have fun exploring this site!";
 var prevCommands = [];
 var commandPlace = -1;
 
@@ -85,19 +85,47 @@ const projects = {
 };
 
 const experience = {
+  "Decagon": {
+    title: "Field Engineer, Pod Lead - Agent Deployment Engineering",
+    company: "Decagon",
+    location: "New York, NY",
+    date: "2026 - Present",
+    description: "Founding Field Engineer building and deploying enterprise AI agents, and leading a pod of field engineers through production deployments.",
+    achievements: [
+      "Primary technical authority for prospects and internal stakeholders. Led the technical POCs behind 5 new customer lands: $18.7M+ TCV ($7.6M+ net-new ACV)",
+      "Lead a pod of 4 Field Engineers through 6 production agent deployments across healthcare, travel, retail, and financial services, and run the pod's deployment reviews",
+      "Drove delivery of the native AWS Connect agent-to-agent voice integration that ~$35M in existing customer business and pipeline depended on",
+      "Co-built Foundry, Decagon's internal demo-building platform, and its knowledge-scraping workflow, replacing an outsourced scraping vendor ($2.60 vs. ~$229 per scrape, ~$190K/year). Cut median demo build time from 3-4 hours to under 30 minutes, and led the infra migration to Cloud Run, Cloud SQL, and Terraform",
+      "Built the Genesys Audio Connector for one of the world's largest banks: a Python WebSocket media adapter and simulation harness now carrying 36K+ calls. Productized as Decagon's standard Genesys integration, live at 2 customers",
+      "Built a custom S3 reader and reusable AWS SigV4 signer for Decagon's Knowledge system (RAG), syncing a major insurance software provider's private help-center content for their proof of value",
+      "Owned a leading digital identity platform's OAuth/OIDC authenticated-chat flow end to end, from prototype to production: the differentiator that won the $890K deal",
+      "Built Decagon's first long-horizon agent for a large healthtech company, designing the stateful coordinator, operating procedures, and eval harness, and hill-climbed it from 65% to 97% pass rate"
+    ]
+  },
   "Gather_AI": {
-    title: "Software Engineer II, Full-Stack (March 2026 - Present) | Software Engineer I, Full-Stack (October 2024 - February 2026)",
+    title: "Software Engineer II, Full-Stack",
     company: "Gather AI",
     location: "Pittsburgh, PA",
-    date: "October 2024 - Present",
-    description: "Building data platforms, analytics dashboards, and review tooling for autonomous drone warehouse inventory operations.",
+    date: "2024 - 2026",
+    description: "Built data platforms, analytics dashboards, and review tooling for autonomous drone warehouse inventory operations.",
     achievements: [
       "Exception Review Platform: Led development of a data labeling platform as part of an outsourcing initiative to audit 1,000+ drone-flagged exceptions daily, freeing 60 hours/week of internal QA capacity",
       "Designed Cochran-formula statistical sampling with deterministic seeding and per-tenant fairness guarantees, minimizing review volume while maintaining 90% confidence coverage across all warehouse customers",
       "Built real-time collaborative exception tagging using Server-Sent Events and RxJS, enabling simultaneous multi-reviewer workflows with live state synchronization",
       "Multi-Tenant Dashboard: Designed and built a multi-tenant analytics dashboard that eliminated all manual metric compilation across facilities for the customer success team, serving inventory accuracy with period-over-period trend analysis",
-      "Engineered a nightly metrics precomputation pipeline replacing on-the-fly SQL aggregations with cron-scheduled jobs, caching 12 metrics across 60 facilities — drone flight performance, ML barcode accuracy, and volumetric pallet estimation — serving queries in sub-second response times",
+      "Engineered a nightly metrics precomputation pipeline replacing on-the-fly SQL aggregations with cron-scheduled jobs, caching 12 metrics across 60 facilities (drone flight performance, ML barcode accuracy, and volumetric pallet estimation), serving queries across all facilities for up to 3 months of data in sub-second response times",
       "Built hierarchical multi-tenant authentication middleware with Auth0 JWTs, enforcing user-subset-of-organization tenant scoping with fail-secure defaults and Azure Application Insights audit logging"
+    ]
+  },
+  "Nodes": {
+    title: "Founder, CEO",
+    company: "Nodes",
+    location: "Toronto, ON",
+    date: "2025 - 2026",
+    description: "Founded Nodes (thenodes.ca), a platform that automates professional networking from sourcing emails to sending hundreds a day for over 1,000 users.",
+    achievements: [
+      "Developed a Chrome extension that scrapes and sources people matching a user's search filters",
+      "Implemented a prefix trie to extract each profile's company from its bio by longest match, resolving multi-word names that dictionary lookups miss. Cut matching time ~99% on long bios (6.5 ms to 56 μs)"
     ]
   },
   "RBC_Amplify": {
@@ -215,7 +243,7 @@ const commands = {
     print(" • ver (v) - Display the version of NickShell.");
     print(" • help (h) - Display available commands.");
     print(" • skills (s) - View my technical skills.");
-    print(" • exp (e) company_name - List all work experience or get details about a specific position.");
+    print(" • exp (e) company_name - List all work experience or get details about a specific position. Example: exp Decagon.");
     print(" • work (w) - View my work history.");
   },
   ilysm: () => {
@@ -241,12 +269,12 @@ const commands = {
   },
   skills: () => {
     print("Technical Skills:\n");
+    print("AI:");
+    print(" • LLM agents, tool calling, evals & hill-climbing, vector search, RAG, voice AI\n");
     print("Languages:");
-    print(" • C++, C, Python, Java, TypeScript, JavaScript, SQL, HTML & CSS\n");
-    print("Frameworks & Libraries:");
-    print(" • React, Next.js, Node.js, NestJS, Express.js, FastAPI, Flask, RxJS, Socket.io, TensorFlow\n");
-    print("Databases & Infrastructure:");
-    print(" • PostgreSQL, MongoDB, Firebase, Docker, AWS, Azure, Auth0");
+    print(" • Python, TypeScript, C++, C, Java, JavaScript, SQL, HTML & CSS, Docker\n");
+    print("Skills:");
+    print(" • React, Node.js, Express.js, TensorFlow, PostgreSQL, ClickHouse, MongoDB, Flask, Socket.io, Firebase, AWS, Azure, Next.js, WebSockets, Twilio/WebRTC, Genesys, GCP (Cloud Run, Cloud SQL), Terraform");
   },
   exp: (company_name = "") => {
     if (company_name.length == 0) {
@@ -255,7 +283,7 @@ const commands = {
       for (const job in experience) {
         print(` • ${job} - ${experience[job].company}`);
       }
-      print("\nExample: exp Gather_AI");
+      print("\nExample: exp Decagon");
       return;
     }
     
