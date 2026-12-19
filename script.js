@@ -5,7 +5,7 @@ const asciiArt =
   "███╗░░██╗██╗░█████╗░██╗░░██╗░█████╗░██╗░░░░░░█████╗░░██████╗  ██╗░░░░░░█████╗░███╗░░░███╗\n████╗░██║██║██╔══██╗██║░░██║██╔══██╗██║░░░░░██╔══██╗██╔════╝  ██║░░░░░██╔══██╗████╗░████║\n██╔██╗██║██║██║░░╚═╝███████║██║░░██║██║░░░░░███████║╚█████╗░  ██║░░░░░███████║██╔████╔██║\n██║╚████║██║██║░░██╗██╔══██║██║░░██║██║░░░░░██╔══██║░╚═══██╗  ██║░░░░░██╔══██║██║╚██╔╝██║\n██║░╚███║██║╚█████╔╝██║░░██║╚█████╔╝███████╗██║░░██║██████╔╝  ███████╗██║░░██║██║░╚═╝░██║\n╚═╝░░╚══╝╚═╝░╚════╝░╚═╝░░╚═╝░╚════╝░╚══════╝╚═╝░░╚═╝╚═════╝░  ╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝";
 
 const intro =
-  "Hi, I'm Nick Lam! Welcome to NickShell, my portfolio website. I graduated from Western University with an Honors in Computer Science (HBSc) and an Honors in Business Administration (HBA) from the Ivey Business School (September 2020 - April 2025), where I placed 1st in 3 case competitions, won 2 hackathons, and served as VP Projects at Founders Network and Project Director at WesternAI. I'm a Field Engineer and Pod Lead at Decagon, where I build and deploy enterprise AI agents. I'm always hacking away at some new side project or learning something new. If you want to see my resume, type 'resume'.\n\nType 'help' or 'h' to see what other commands are available. Have fun exploring this site!";
+  "Hi, I'm Nick Lam! Welcome to NickShell, my portfolio website. I graduated from Western University with an Honors in Computer Science (HBSc) and an Honors in Business Administration (HBA) from the Ivey Business School (September 2020 - April 2025), where I placed 1st in 3 case competitions, won 2 hackathons, and served as VP Projects at Founders Network and Project Director at WesternAI. I'm Manager, Field Engineering at Decagon, where I build and deploy enterprise AI agents. I'm always hacking away at some new side project or learning something new. If you want to see my resume, type 'resume'.\n\nType 'help' or 'h' to see what other commands are available. Have fun exploring this site!";
 var prevCommands = [];
 var commandPlace = -1;
 
@@ -86,11 +86,11 @@ const projects = {
 
 const experience = {
   "Decagon": {
-    title: "Field Engineer, Pod Lead - Agent Deployment Engineering",
+    title: "Manager, Field Engineering",
     company: "Decagon",
     location: "New York, NY",
     date: "2026 - Present",
-    description: "Founding Field Engineer building and deploying enterprise AI agents, and leading a pod of field engineers through production deployments.",
+    description: "Manager, Field Engineering, building and deploying enterprise AI agents, and leading a pod of field engineers through production deployments.",
     achievements: [
       "Primary technical authority for prospects and internal stakeholders. Led the technical POCs behind 5 new customer lands: $18.7M+ TCV ($7.6M+ net-new ACV)",
       "Lead a pod of 4 Field Engineers through 6 production agent deployments across healthcare, travel, retail, and financial services, and run the pod's deployment reviews",
